@@ -1,4 +1,4 @@
-# Student Management & Campus Navigator API
+# Student Management & Campus Navigator 
 
 A FastAPI-based backend application that combines **Student Management**, **Campus Navigation**, **Weather Information**, and **JWT-Based Authentication**. The application uses **MongoDB Atlas** for cloud database storage and integrates with the **OpenWeatherMap API** to provide real-time weather information for campus locations.
 
