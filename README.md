@@ -4,7 +4,7 @@ A FastAPI-based backend application that combines **Student Management**, **Camp
 
 ---
 
-## 🚀 Features
+##  Features
 
 ### 👨‍🎓 Student Management
 
@@ -84,7 +84,7 @@ student-campus-api/
 
 ---
 
-## ⚙️ Installation
+##  Installation
 
 ### Create and activate a virtual environment
 
@@ -169,7 +169,7 @@ http://127.0.0.1:8000/docs
 
 ---
 
-## 🔄 Project Workflow
+## Project Workflow
 
 ```text
 User
